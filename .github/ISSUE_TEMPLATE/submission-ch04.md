@@ -27,5 +27,5 @@ labels: submission
 
 <!-- Five new commits made in the terminal, each a real change in notes/,
      each message starting with an English verb (Add, Update, Fix ...).
-     I may point at one line and ask what that commit changed.
+     Each message must say what you changed.
      Deadline: before the next class starts. -->
