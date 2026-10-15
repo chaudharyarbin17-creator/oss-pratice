@@ -1,44 +1,54 @@
 # Class intros
 
-One line per student, in your own row (the instructor shows the row letters on the screen), right under the comment: `- [StudentID](StudentID.md)``
+One line per student, in your own row (the instructor shows the row letters on the screen), right under the comment: `- [StudentID](StudentID.md)`
 
 ## Row A
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row B
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row C
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row D
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row E
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row F
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row G
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row H
 
-< Tamang Rajiv,Lama Amrit,Chaudhary Arbin,Lama Bibek >
-[23120163] (23120163.md)
+<!-- add your line below this comment -->
+- [teacher](teacher.md)
+
 ## Row I
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row J
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
