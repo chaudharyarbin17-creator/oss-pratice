@@ -5,40 +5,50 @@ One line per student, in your own row (the instructor shows the row letters on t
 ## Row A
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row B
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row C
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row D
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row E
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row F
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row G
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row H
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row I
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
 ## Row J
 
 <!-- add your line below this comment -->
+- [teacher](teacher.md)
 
