@@ -1,6 +1,6 @@
 # Class intros
 
-One line per student, in your own row (the instructor shows the row letters on the screen), right under the comment: `- [StudentID](StudentID.md)`
+One line per student, in your own row (the instructor shows the row letters on the screen), right under the comment: `- [23120163](23120163.md)`
 
 ## Row A
 
@@ -31,8 +31,8 @@ One line per student, in your own row (the instructor shows the row letters on t
 <!-- add your line below this comment -->
 
 ## Row H
-
-<!-- add your line below this comment -->
+Team F
+< Tamang Rajiv,Lama Amrit,Chaudhary Arbin,Lama Bibek >
 
 ## Row I
 
