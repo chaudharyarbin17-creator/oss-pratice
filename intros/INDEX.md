@@ -39,6 +39,6 @@ One line per student, in your own row (the instructor shows the row letters on t
 <!-- add your line below this comment -->
 
 ## Row J
-
+- [24950044](24950044.md)
 <!-- add your line below this comment -->
 
