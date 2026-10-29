@@ -1,0 +1,4 @@
+- **Name:** Professor Lee
+- **Country:** Korea
+- **Favourite open source project:** Git - every project in this course runs on it
+- **My goal this semester:** Help every student open a first pull request
