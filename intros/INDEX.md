@@ -10,7 +10,6 @@ One line per student, in your own row (the instructor shows the row letters on t
 ## Row B
 <!-- add your line below this comment -->
 - [teacher](teacher.md)
-- [23120201](23120201.sabuj%20md%20farhad%20hossen) - SABUJ MD FARHAD HOSSEN
 ## Row C
 
 <!-- add your line below this comment -->
