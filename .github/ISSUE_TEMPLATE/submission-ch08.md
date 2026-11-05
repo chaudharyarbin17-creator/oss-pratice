@@ -39,6 +39,7 @@ What I changed or checked myself:
 
 <!-- Checklist before you submit:
      - tools/hello_<library>.py is pushed and takes --name
+     - it uses one of the four libraries (rich, tabulate, python-dateutil, requests) with your own words and values, not the example as it is
      - requirements.txt in the repository root has ONE pinned line, like tabulate==0.10.0
      - README.md has one line that says how to run it
      Graded: it runs from your README, the version is pinned, and you can explain every line.
