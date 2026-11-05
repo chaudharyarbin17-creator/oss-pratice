@@ -50,6 +50,7 @@ One line per student, in your own row (the instructor shows the row letters on t
 ## Row J
 - [24950044](24950044.md)
 <!-- add your line below this comment -->
+- [20240470](20240470.md)
 - [24950008](24950008.md)
 - [teacher](teacher.md)
 
